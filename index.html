@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Number Guessing Game-Guess the fate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <h1>Number Guessing Game-Guess the fate</h1>
+  <div id="sessionStats">Loading session...</div>
+</header>
+<main>
+  <div id="gif-area"><div class="gif-inner">GIF / Image Placeholder</div></div>
+  <div id="panel" class="fade">
+    <div id="story-text"></div>
+  <div id="stageNarrative" class="stage-narrative" style="margin:.4rem 0 .6rem;font-size:.75rem;opacity:.85;"></div>
+    <div id="crime-choices" style="display:none;"></div>
+    <div id="outcome-display" class="outcome-display" style="display:none;"></div>
+    <div id="result"></div>
+    <div id="guess-box">
+      <label for="guess">Your Guess (1-100):</label>
+      <input id="guess" type="number" min="1" max="100" />
+      <button id="submitBtn">Submit</button>
+      <button id="nextBtn" class="secondary" style="display:none;">Next ▶</button>
+      <button id="restartBtn" class="danger" style="margin-left:auto;">⟳ Restart</button>
+    </div>
+    <div id="hints"></div>
+    <details open>
+      <summary>Life Path Log</summary>
+      <div id="log"></div>
+    </details>
+  </div>
+</main>
+<footer>All outcomes are fictional • Adjust ranges or narrative in source code.</footer>
+<script src="app.js"></script>
+</body>
+</html>
